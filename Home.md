@@ -4,9 +4,9 @@ Programa desenvolvido para a matéria Engenharia de Software (EEL873)
 
 Abaixo estão os documentos que foram utilizados durante o processo de desenvolvimento do programa:
 
-Requisitos: <https://www.dropbox.com/s/9ijvpo8p0dnikku/LISTA-REQUISITOS-URUGUAI-EntregueV2.pdf?dl=0>
+Requisitos: <https://www.dropbox.com/s/vf0p24jdq78q28n/LISTA-REQUISITOS-URUGUAI-EntregueV3.docx?dl=0>
 
-Casos de Uso: <https://www.dropbox.com/s/2gol7nklhnlnhf8/Especificacao%20Casos%20de%20Uso-Uruguai-Entregue.pdf?dl=0>
+Casos de Uso: <https://www.dropbox.com/s/xe29yari44v1ueb/ESPECIFICA%C3%87%C3%83O-CASOS-DE-USO-URUGUAI-ENTREGUEV2.docx?dl=0>
 
 Diagrama de Classes:
 
