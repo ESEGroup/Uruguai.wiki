@@ -6,7 +6,9 @@ Abaixo estão os documentos que foram utilizados durante o processo de desenvolv
 
 **Requisitos:** [Link Dropbox](https://www.dropbox.com/s/vmnim0b807z036t/LISTA-REQUISITOS-URUGUAI-EntregueV3.pdf?dl=0)
 
-**Casos de Uso:** [Link Dropbox](https://www.dropbox.com/s/fnxhvdylair5oej/ESPECIFICA%C3%87%C3%83O-CASOS-DE-USO-URUGUAI-ENTREGUEV2.pdf?dl=0)
+**Casos de Uso:**
+* _.pdf_: [Link Dropbox](https://www.dropbox.com/s/fnxhvdylair5oej/ESPECIFICA%C3%87%C3%83O-CASOS-DE-USO-URUGUAI-ENTREGUEV2.pdf?dl=0)
+* _.asta_: [Link Dropbox](https://www.dropbox.com/s/bg7hjjrhviaran7/Diagrama%20de%20Casos%20de%20Uso%20-%20Uruguai.asta?dl=0)
 
 **Diagrama de Classes:** 
 * _.pdf_: [Link Dropbox](https://www.dropbox.com/s/zjr724puo9ernnt/DIAGRAMA-DE-CLASSES-URUGUAI-ENTREGUE.pdf?dl=0)
