@@ -1,5 +1,3 @@
-Welcome to the Uruguai wiki!
-
 Programa desenvolvido para a matéria Engenharia de Software (EEL873)
 
 Abaixo estão os documentos que foram utilizados durante o processo de desenvolvimento do programa SIMPE:
