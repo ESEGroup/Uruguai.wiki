@@ -20,7 +20,7 @@ Abaixo estão os documentos que foram utilizados durante o processo de desenvolv
 
 **Plano do Projeto:** [Link Dropbox](https://www.dropbox.com/s/qlo7y6vq18nw3cp/Plano_Projeto_URUGUAI.pdf?dl=0)
 
-**Video Demonstrativo:**  [Sendo Feito]()
+**Video Demonstrativo:**  [Link Dropbox](https://www.dropbox.com/s/cln1g5cz8t2onnh/VideoDemonstrativo1%C2%AARelease.mp4?dl=0)
 
 
  
