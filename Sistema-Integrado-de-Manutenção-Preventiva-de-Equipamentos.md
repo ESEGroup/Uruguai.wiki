@@ -1,4 +1,4 @@
-Programa desenvolvido para a matéria Engenharia de Software (EEL873)
+Programa desenvolvido para a matéria Engenharia de Software 2016.2 (EEL873)
 
 Abaixo estão os documentos que foram utilizados durante o processo de desenvolvimento do programa SIMPE:
 
