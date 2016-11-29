@@ -20,6 +20,12 @@ Abaixo estão os documentos que foram utilizados durante o processo de desenvolv
 
 **- Video Demonstrativo da 1ª Release:**  [Link Dropbox](https://www.dropbox.com/s/cln1g5cz8t2onnh/VideoDemonstrativo1%C2%AARelease.mp4?dl=0)
 
+**- Plano de Testes:** [SENDO FEITO]()
+
+**- Teste de Sistema:** [SENDO FEITO]()
+
+**- Testes de Unidade:** [SENDO FEITO]()
+
 
  
 
