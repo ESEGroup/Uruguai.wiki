@@ -21,9 +21,9 @@ Abaixo estão os documentos que foram utilizados durante o processo de desenvolv
 **- Video Demonstrativo da 1ª Release (15/11/16):**  [Link Dropbox](https://www.dropbox.com/s/cln1g5cz8t2onnh/VideoDemonstrativo1%C2%AARelease.mp4?dl=0)
 
 **- Planejamento de Testes (06/12/16):**
-* _.Plano de Testes_: [SENDO FEITO]()
-* _.Testes de Sistema_: [SENDO FEITO]()
-* _.Testes de Unidade_: [SENDO FEITO]()
+* _Plano de Testes_: [SENDO FEITO]()
+* _Testes de Sistema_: [SENDO FEITO]()
+* _Testes de Unidade_: [SENDO FEITO]()
 
 **- Projeto Final (19/12/16):** [SENDO FEITO]()
 
