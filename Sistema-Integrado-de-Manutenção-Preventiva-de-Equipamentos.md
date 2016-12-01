@@ -23,7 +23,9 @@ Abaixo estão os documentos que foram utilizados durante o processo de desenvolv
 **- Planejamento de Testes (06/12/16):**
 * _Plano de Testes_: [SENDO FEITO]()
 * _Testes de Sistema_: [SENDO FEITO]()
-* _Testes de Unidade_: [SENDO FEITO]()
+* _Testes de Unidade_: 
+     * _Classe Vistoria_: [SENDO FEITO]()
+     * _Classe Equipamento_: [SENDO FEITO]()
 
 **- Projeto Final (19/12/16):** [SENDO FEITO]()
 
