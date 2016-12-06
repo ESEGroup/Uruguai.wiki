@@ -21,11 +21,11 @@ Abaixo estão os documentos que foram utilizados durante o processo de desenvolv
 **- Video Demonstrativo da 1ª Release (15/11/16):**  [Link Dropbox](https://www.dropbox.com/s/cln1g5cz8t2onnh/VideoDemonstrativo1%C2%AARelease.mp4?dl=0)
 
 **- Planejamento de Testes (06/12/16):**
-* _Plano de Testes_: [SENDO FEITO]()
-* _Testes de Sistema_: [SENDO FEITO]()
+* _Plano de Testes_: [Link Dropbox](https://www.dropbox.com/s/yud0vka4eqaua5q/Plano%20de%20Testes%20-%20URUGUAI.pdf?dl=0)
+* _Casos de Teste_: [Link Dropbox](https://www.dropbox.com/s/szu672v8qs1wkku/Casos%20de%20Testes%20-%20URUGUAI.pdf?dl=0)
 * _Testes de Unidade_: 
-     * _Classe Inspeção_: [SENDO FEITO]()
-     * _Classe Equipamento_: [SENDO FEITO]()
+     * _Classe Inspeção_: [Link Dropbox](https://www.dropbox.com/s/tu9kyeecm4frcnk/Casos%20de%20Teste%20de%20Inspection%20.pdf?dl=0)
+     * _Classe Equipamento_: [Link Dropbox](https://www.dropbox.com/s/aafovkpprhj5mkz/Casos%20de%20Teste%20de%20Equipamento%20.pdf?dl=0)
 
 **- Projeto Final (19/12/16):** [SENDO FEITO]()
 
