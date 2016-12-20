@@ -16,7 +16,7 @@ Abaixo estão os documentos que foram utilizados durante o processo de desenvolv
 * _.pdf_: [Link Dropbox](https://www.dropbox.com/s/1zpvnxyv2v2rwom/DIAGRAMA-DE-SEQUENCIA-URUGUAI-ENTREGUE-V1.1.pdf?dl=0)
 * _.asta_: [Link Dropbox](https://www.dropbox.com/s/jp6xez9qo3zv5sm/Diagrama%20de%20Sequ%C3%AAncia%20-%20Uruguai.asta?dl=0)
 
-**- Plano do Projeto (15/11/16):** [Link Dropbox](https://www.dropbox.com/s/qlo7y6vq18nw3cp/Plano_Projeto_URUGUAI.pdf?dl=0)
+**- Plano do Projeto Versão 2.0:** [Link Dropbox](https://www.dropbox.com/s/xsiz6foeja4hx3p/Plano_Projeto_URUGUAI-V2.docx?dl=0)
 
 **- Video Demonstrativo da 1ª Release (15/11/16):**  [Link Dropbox](https://www.dropbox.com/s/cln1g5cz8t2onnh/VideoDemonstrativo1%C2%AARelease.mp4?dl=0)
 
