@@ -18,7 +18,7 @@ Abaixo estão os documentos que foram utilizados durante o processo de desenvolv
 
 **- Plano do Projeto Versão 2.0:** [Link Dropbox](https://www.dropbox.com/s/xsiz6foeja4hx3p/Plano_Projeto_URUGUAI-V2.docx?dl=0)
 
-**- Video Demonstrativo da 1ª Release (15/11/16):**  [Link Dropbox](https://www.dropbox.com/s/cln1g5cz8t2onnh/VideoDemonstrativo1%C2%AARelease.mp4?dl=0)
+**- Video Demonstrativo da 1ª Release:**  [Link Dropbox](https://www.dropbox.com/s/cln1g5cz8t2onnh/VideoDemonstrativo1%C2%AARelease.mp4?dl=0)
 
 **- Planejamento de Testes:**
 * _Plano de Testes Versão 2.0_: [Link Dropbox](https://www.dropbox.com/s/vd43ocantcl01qy/Plano%20de%20Testes%20-%20URUGUAI-V2.0.docx?dl=0)
