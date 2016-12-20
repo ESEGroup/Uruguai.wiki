@@ -27,6 +27,4 @@ Abaixo estão os documentos que foram utilizados durante o processo de desenvolv
      * _Classe Inspeção Versão 1.1_: [Link Dropbox](https://www.dropbox.com/s/ll5rq7xre5h0v8l/Casos%20de%20Teste%20de%20InspectionV1.1.docx?dl=0)
      * _Classe Equipamento Versão 1.1_: [Link Dropbox](https://www.dropbox.com/s/lt02d0xnye2vx97/Casos%20de%20Teste%20de%20EquipamentoV1.1.docx?dl=0)
 
-**- Projeto Final (19/12/16):** [SENDO FEITO]()
-
 **- Apresentação do Projeto (19/12/16):** [SENDO FEITO]()
