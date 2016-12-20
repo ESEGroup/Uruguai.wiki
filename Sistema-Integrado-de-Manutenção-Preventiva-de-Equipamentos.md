@@ -8,13 +8,13 @@ Abaixo estão os documentos que foram utilizados durante o processo de desenvolv
 * _.pdf_: [Link Dropbox](https://www.dropbox.com/s/fnxhvdylair5oej/ESPECIFICA%C3%87%C3%83O-CASOS-DE-USO-URUGUAI-ENTREGUEV2.pdf?dl=0)
 * _.asta_: [Link Dropbox](https://www.dropbox.com/s/bg7hjjrhviaran7/Diagrama%20de%20Casos%20de%20Uso%20-%20Uruguai.asta?dl=0)
 
-**- Diagrama de Classes (15/11/16):** 
+**- Diagrama de Classes V2.1:** 
 * _.pdf_: [Link Dropbox](https://www.dropbox.com/s/0tv8fkvtbg9jzqs/DIAGRAMA-DE-CLASSES-URUGUAI-ENTREGUE-V2.1.pdf?dl=0)
 * _.asta_: [Link Dropbox](https://www.dropbox.com/s/qztzk5x43qyyvjo/Diagrama%20de%20Clases%20-%20Uruguai-New.asta?dl=0)
 
-**- Diagrama de Sequencia (15/11/16):**
-* _.pdf_: [Link Dropbox](https://www.dropbox.com/s/ri975tukv7yn1ol/DIAGRAMA-DE-SEQUENCIA-URUGUAI-ENTREGUE.pdf?dl=0)
-* _.asta_: [Link Dropbox](https://www.dropbox.com/s/xux8u8mounrmu4f/Diagrama%20de%20Sequ%C3%AAncia%20-%20Uruguai.asta?dl=0)
+**- Diagrama de Sequencia V1.1:**
+* _.pdf_: [Link Dropbox](https://www.dropbox.com/s/1zpvnxyv2v2rwom/DIAGRAMA-DE-SEQUENCIA-URUGUAI-ENTREGUE-V1.1.pdf?dl=0)
+* _.asta_: [Link Dropbox](https://www.dropbox.com/s/jp6xez9qo3zv5sm/Diagrama%20de%20Sequ%C3%AAncia%20-%20Uruguai.asta?dl=0)
 
 **- Plano do Projeto (15/11/16):** [Link Dropbox](https://www.dropbox.com/s/qlo7y6vq18nw3cp/Plano_Projeto_URUGUAI.pdf?dl=0)
 
