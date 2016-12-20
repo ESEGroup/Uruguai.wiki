@@ -4,9 +4,9 @@ Abaixo estão os documentos que foram utilizados durante o processo de desenvolv
 
 **- Requisitos Versão 2.4:** [Link Dropbox](https://www.dropbox.com/s/etl56bm3e845t82/LISTA-REQUISITOS-URUGUAI-V4.pdf?dl=0)
 
-**- Casos de Uso (25/10/16):**
-* _.pdf_: [Link Dropbox](https://www.dropbox.com/s/fnxhvdylair5oej/ESPECIFICA%C3%87%C3%83O-CASOS-DE-USO-URUGUAI-ENTREGUEV2.pdf?dl=0)
-* _.asta_: [Link Dropbox](https://www.dropbox.com/s/bg7hjjrhviaran7/Diagrama%20de%20Casos%20de%20Uso%20-%20Uruguai.asta?dl=0)
+**- Casos de Uso Versão 4.0:**
+* _.pdf_: [Link Dropbox](https://www.dropbox.com/s/hstuvd3mc3t6d3p/ESPECIFICA%C3%87%C3%83O-CASOS-DE-USO-URUGUAI-ENTREGUE-V4.pdf?dl=0)
+* _.asta_: [Link Dropbox](https://www.dropbox.com/s/54tf1kv6q0xkwma/Diagrama%20de%20Casos%20de%20Uso%20-%20Uruguai.asta?dl=0)
 
 **- Diagrama de Classes Versão 2.1:** 
 * _.pdf_: [Link Dropbox](https://www.dropbox.com/s/0tv8fkvtbg9jzqs/DIAGRAMA-DE-CLASSES-URUGUAI-ENTREGUE-V2.1.pdf?dl=0)
