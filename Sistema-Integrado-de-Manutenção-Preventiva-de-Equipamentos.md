@@ -9,8 +9,8 @@ Abaixo estão os documentos que foram utilizados durante o processo de desenvolv
 * _.asta_: [Link Dropbox](https://www.dropbox.com/s/bg7hjjrhviaran7/Diagrama%20de%20Casos%20de%20Uso%20-%20Uruguai.asta?dl=0)
 
 **- Diagrama de Classes (15/11/16):** 
-* _.pdf_: [Link Dropbox](https://www.dropbox.com/s/zjr724puo9ernnt/DIAGRAMA-DE-CLASSES-URUGUAI-ENTREGUE.pdf?dl=0)
-* _.asta_: [Link Dropbox](https://www.dropbox.com/s/hh8qdf1nu73cdio/Diagrama%20de%20Clases%20-%20Uruguai-New.asta?dl=0>)
+* _.pdf_: [Link Dropbox](https://www.dropbox.com/s/0tv8fkvtbg9jzqs/DIAGRAMA-DE-CLASSES-URUGUAI-ENTREGUE-V2.1.pdf?dl=0)
+* _.asta_: [Link Dropbox](https://www.dropbox.com/s/qztzk5x43qyyvjo/Diagrama%20de%20Clases%20-%20Uruguai-New.asta?dl=0)
 
 **- Diagrama de Sequencia (15/11/16):**
 * _.pdf_: [Link Dropbox](https://www.dropbox.com/s/ri975tukv7yn1ol/DIAGRAMA-DE-SEQUENCIA-URUGUAI-ENTREGUE.pdf?dl=0)
