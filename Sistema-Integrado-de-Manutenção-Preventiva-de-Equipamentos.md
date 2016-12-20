@@ -27,4 +27,4 @@ Abaixo estão os documentos que foram utilizados durante o processo de desenvolv
      * _Classe Inspeção Versão 1.1_: [Link Dropbox](https://www.dropbox.com/s/ll5rq7xre5h0v8l/Casos%20de%20Teste%20de%20InspectionV1.1.docx?dl=0)
      * _Classe Equipamento Versão 1.1_: [Link Dropbox](https://www.dropbox.com/s/lt02d0xnye2vx97/Casos%20de%20Teste%20de%20EquipamentoV1.1.docx?dl=0)
 
-**- Apresentação do Projeto (19/12/16):** [Link Dropbox](https://www.dropbox.com/s/zh0r5sbut3jphju/Apresenta%C3%A7%C3%A3o%20-%20Uruguai.pptx?dl=0)
+**- Apresentação do Projeto:** [Link Dropbox](https://www.dropbox.com/s/zh0r5sbut3jphju/Apresenta%C3%A7%C3%A3o%20-%20Uruguai.pptx?dl=0)
