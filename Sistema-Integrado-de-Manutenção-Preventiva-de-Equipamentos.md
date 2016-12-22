@@ -28,3 +28,5 @@ Abaixo estão os documentos que foram utilizados durante o processo de desenvolv
      * _Classe Equipamento Versão 1.1_: [Link Dropbox](https://www.dropbox.com/s/lt02d0xnye2vx97/Casos%20de%20Teste%20de%20EquipamentoV1.1.docx?dl=0)
 
 **- Apresentação do Projeto:** [Link Dropbox](https://www.dropbox.com/s/zh0r5sbut3jphju/Apresenta%C3%A7%C3%A3o%20-%20Uruguai.pptx?dl=0)
+
+**- Pasta do Projeto:** [Pasta Dropbox](https://www.dropbox.com/sh/sc2pw9kj3n0o0yi/AAB7cQeOu8jdplkESm8klxtJa?dl=0)
